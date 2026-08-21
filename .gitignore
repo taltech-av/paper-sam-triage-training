@@ -23,18 +23,31 @@ ipython/test_img
 *.pkl
 ipython/*.png
 test_images/*
-zod_dataset/annotation
-zod_dataset/annotation_lidar_only
-zod_dataset/lidar_png
-zod_dataset/camera
-zod_dataset/annotation_camera_only
-zod_dataset/annotation_fusion
+# --- datasets -------------------------------------------------------------
+# The payload (imagery, LiDAR rasters, annotation PNGs) never goes in git; the
+# split lists that define an experiment do, because they are what makes a run
+# reproducible and they are a few hundred KB. zod_dataset/ currently holds
+# 6,410 frames and ~17k annotation PNGs, so an unguarded `git add -A` would
+# stage all of it.
+zod_dataset/*
+!zod_dataset/*.txt
+!zod_dataset/splits_*/
+zod_dataset/splits_*/*
+!zod_dataset/splits_*/*.txt
+!zod_dataset/splits_*/*.json
 waymo_dataset/labeled
+xod_dataset/labeled
+
 venv
 venv311
 venv312
 paper
 paper2
 paper_sam
-xod_dataset/labeled
 .claude
+
+# --- scripts that must be versioned ---------------------------------------
+# `*.sh` above is a blanket ignore, but the seed jobs source _common.sh and the
+# transfer scripts are the only record of how the cluster was fed.
+!hpc_transfer/*.sh
+!slurms/**/*.sh

@@ -11,7 +11,7 @@
  "CLI": {
   "backbone": "swin_fusion",
   "mode": "cross_fusion",
-  "path": "/mnt/ml/zod_temp/vlm/human_verified/splits/"
+  "path": "zod_dataset/vlm/human_verified/splits/"
  },
  "General": {
   "device": "cuda:0",
@@ -60,9 +60,9 @@
  },
  "Dataset": {
   "name": "zod",
-  "dataset_root": "/mnt/ml/zod_temp",
-  "train_split": "/mnt/ml/zod_temp/vlm/human_verified/splits/train.txt",
-  "val_split": "/mnt/ml/zod_temp/vlm/human_verified/splits/validation.txt",
+  "dataset_root": "zod_dataset",
+  "train_split": "zod_dataset/vlm/human_verified/splits/train.txt",
+  "val_split": "zod_dataset/vlm/human_verified/splits/validation.txt",
   "annotation_path": "annotation_raw_sam",
   "dataset_classes": [
    {
@@ -175,7 +175,7 @@
   }
  },
  "Eval": {
-  "splits": "/mnt/ml/zod_temp/vlm/human_verified/splits",
+  "splits": "zod_dataset/vlm/human_verified/splits",
   "reference": "vlm/human_verified/annotation",
   "metrics_out": "logs/vlm/frame_metrics/cleaning/raw_sam_fusion.json"
  }

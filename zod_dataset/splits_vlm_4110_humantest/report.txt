@@ -1,0 +1,97 @@
+========================================================================
+SPLIT DISTRIBUTION REPORT
+========================================================================
+
+  Per-class pixel share vs frame share (a split is even when they match):
+    split      frames  frames %    vehicle %       sign %    cyclist % pedestrian %
+    train        2642     64.3%        64.8%        63.8%        67.2%        63.4%
+    val           467     11.4%        11.4%        11.3%        11.9%        11.2%
+    test         1001     24.4%        23.8%        24.9%        20.9%        25.4%
+    TOTAL        4110    100.0% 102,845,432p  22,770,115p   6,672,549p   4,584,704p
+
+ALL FRAMES  (n=4110)
+  Weather distribution:
+    day_fair          2758   67.1%
+    day_rain           486   11.8%
+    night_fair         612   14.9%
+    night_rain         129    3.1%
+    snow               125    3.0%
+  Rare-class presence:
+    has cyclist/ped    2959   72.0%
+    none               1151   28.0%
+  Pixel distribution (object classes only, mean % per frame):
+    vehicle       mean=2.390%  present=3967/4110
+    sign          mean=0.529%  present=4010/4110
+    cyclist       mean=0.155%  present=2438/4110
+    pedestrian    mean=0.107%  present=2498/4110
+
+TRAIN  (n=2642)
+  Weather distribution:
+    day_fair          1782   67.4%
+    day_rain           309   11.7%
+    night_fair         396   15.0%
+    night_rain          73    2.8%
+    snow                82    3.1%
+  Rare-class presence:
+    has cyclist/ped    1884   71.3%
+    none                758   28.7%
+  Pixel distribution (object classes only, mean % per frame):
+    vehicle       mean=2.409%  present=2553/2642
+    sign          mean=0.526%  present=2578/2642
+    cyclist       mean=0.162%  present=1563/2642
+    pedestrian    mean=0.105%  present=1584/2642
+
+VAL  (n=467)
+  Weather distribution:
+    day_fair           315   67.5%
+    day_rain            55   11.8%
+    night_fair          70   15.0%
+    night_rain          13    2.8%
+    snow                14    3.0%
+  Rare-class presence:
+    has cyclist/ped     345   73.9%
+    none                122   26.1%
+  Pixel distribution (object classes only, mean % per frame):
+    vehicle       mean=2.405%  present=441/467
+    sign          mean=0.525%  present=453/467
+    cyclist       mean=0.162%  present=282/467
+    pedestrian    mean=0.105%  present=286/467
+
+TEST  (n=1001)
+  Weather distribution:
+    day_fair           661   66.0%
+    day_rain           122   12.2%
+    night_fair         146   14.6%
+    night_rain          43    4.3%
+    snow                29    2.9%
+  Rare-class presence:
+    has cyclist/ped     730   72.9%
+    none                271   27.1%
+  Pixel distribution (object classes only, mean % per frame):
+    vehicle       mean=2.336%  present=973/1001
+    sign          mean=0.541%  present=979/1001
+    cyclist       mean=0.133%  present=593/1001
+    pedestrian    mean=0.111%  present=628/1001
+
+========================================================================
+PER-WEATHER TEST SUBSETS
+========================================================================
+  test_day_fair           661 frames
+  test_day_rain           122 frames
+  test_night_fair         146 frames
+  test_night_rain          43 frames
+  test_snow                29 frames
+
+========================================================================
+STRATA DETAIL  (weather × rare-class presence)
+========================================================================
+  day_fair__common                total= 557  train= 374  val=  63  test= 120
+  day_fair__rare                  total=2201  train=1408  val= 252  test= 541
+  day_rain__common                total= 134  train=  81  val=  14  test=  39
+  day_rain__rare                  total= 352  train= 228  val=  41  test=  83
+  night_fair__common              total= 330  train= 227  val=  32  test=  71
+  night_fair__rare                total= 282  train= 169  val=  38  test=  75
+  night_rain__common              total=  85  train=  43  val=  10  test=  32
+  night_rain__rare                total=  44  train=  30  val=   3  test=  11
+  snow__common                    total=  45  train=  33  val=   3  test=   9
+  snow__rare                      total=  80  train=  49  val=  11  test=  20

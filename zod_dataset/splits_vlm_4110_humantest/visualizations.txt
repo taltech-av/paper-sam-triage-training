@@ -1,0 +1,10 @@
+camera/frame_000012.png
+camera/frame_004258.png
+camera/frame_000116.png
+camera/frame_005564.png
+camera/frame_000573.png
+camera/frame_003997.png
+camera/frame_000130.png
+camera/frame_010599.png
+camera/frame_001535.png
+camera/frame_008054.png

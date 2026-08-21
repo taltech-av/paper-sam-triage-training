@@ -10,7 +10,7 @@
  "CLI": {
   "backbone": "swin_fusion",
   "mode": "cross_fusion",
-  "path": "/mnt/ml/zod_temp/splits_vlm_4110_humantest/"
+  "path": "zod_dataset/splits_vlm_4110_humantest/"
  },
  "General": {
   "device": "cuda:0",
@@ -59,9 +59,9 @@
  },
  "Dataset": {
   "name": "zod",
-  "dataset_root": "/mnt/ml/zod_temp",
-  "train_split": "/mnt/ml/zod_temp/splits_vlm_4110_humantest/train.txt",
-  "val_split": "/mnt/ml/zod_temp/splits_vlm_4110_humantest/validation.txt",
+  "dataset_root": "zod_dataset",
+  "train_split": "zod_dataset/splits_vlm_4110_humantest/train.txt",
+  "val_split": "zod_dataset/splits_vlm_4110_humantest/validation.txt",
   "annotation_path": "vlm/qwen2.5vl_72b_v2/annotation_triage",
   "dataset_classes": [
    {
@@ -174,7 +174,7 @@
   }
  },
  "Eval": {
-  "splits": "/mnt/ml/zod_temp/splits_vlm_4110_humantest",
+  "splits": "zod_dataset/splits_vlm_4110_humantest",
   "reference": "vlm/human_verified/annotation",
   "metrics_out": "logs/vlm/frame_metrics/ladder/qwen_triage_fusion.json"
  }
